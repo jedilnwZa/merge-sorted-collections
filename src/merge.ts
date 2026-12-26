@@ -4,9 +4,7 @@ export function merge(
   collection_3: number[],
 ): number[] {
   const result: number[] = [];
-  let i = 0;
-  let j = 0;
-  let k = collection_3.length - 1;
+  let i = 0; let j = 0; let k = collection_3.length - 1;
 
   while (i < collection_1.length || j < collection_2.length || k >= 0) {
     const a = i < collection_1.length ? collection_1[i] : Infinity;
@@ -16,10 +14,12 @@ export function merge(
     if (a <= b && a <= c) {
       result.push(a);
       i++;
-    } else if (b <= c) {
+    } 
+    else if (b <= c) {
       result.push(b);
       j++;
-    } else {
+    } 
+    else {
       result.push(c);
       k--;
     }
